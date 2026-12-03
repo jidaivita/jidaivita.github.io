@@ -4,7 +4,7 @@
 
 Personal academic homepage of Ji Dai, a master's student at Beijing University of Posts and Telecommunications.
 
-Research interests: **Representation Learning**, **World Models**, and **General Physical Intelligence**.
+Research focus: **Physical Intelligence**, with an emphasis on **Agentic Robotics** and **VLA & World Models**.
 
 The site includes research and business experience, selected publications, awards, and academic service.
 
